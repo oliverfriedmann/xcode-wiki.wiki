@@ -56,6 +56,25 @@
   Replace `UIApplication.openSettingsURLString` with `UIApplicationOpenSettingsURLString` in code.
 
 
+* Cordova build fails with `Cannot read property 'toLowerCase' of undefined`.
+
+  **Solution**
+
+  Replace the `availableDevices` function in `platforms/ios/cordova/lib/list-emulator-build-targets`
+  with the following:
+  ```
+  var availableDevices = Object.keys(devices).reduce(function (availAcc, deviceCategory) {
+    var availableDevicesInCategory = devices[deviceCategory];
+    availableDevicesInCategory.forEach(function (device) {
+        if (device && device.name === deviceType.name.replace(/\-inch/g, ' inch') && device.isAvailable == true) {
+            availAcc.push(device);
+        }
+    });
+    return availAcc;
+  }, []);
+  ```
+
+
 * Setup of `onesignal-cordova-plugin`.
 
   **Solution**
