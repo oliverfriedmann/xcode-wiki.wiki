@@ -75,6 +75,14 @@
   ```
 
 
+* Xcode linking fails because particular symbols are not found for architecture, e.g. for arm64.
+
+  **Solution**
+
+  Add (if not already existing) `libc++.tbd`, `libz.tbd`, `Security.framework` and `SystemConfiguration.framework` to `Frameworks, Libraries, and Embedded Content`.
+
+
+
 * Setup of `onesignal-cordova-plugin`.
 
   **Solution**
