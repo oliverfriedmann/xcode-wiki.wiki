@@ -83,6 +83,20 @@
 
 
 
+* Not finding symbols `FBSDKShareOpenGraphObject`.
+
+  **Solution**
+
+  Just comment out the paragraph using it. Not important.
+
+
+* iOS Submission error with Sentry plugin because of unsupported architectures.
+
+  **Solution**
+
+  Go to `Build Phases` and add the two scripts from: https://docs.sentry.io/platforms/javascript/cordova/#installation
+
+
 * Setup of `onesignal-cordova-plugin`.
 
   **Solution**
