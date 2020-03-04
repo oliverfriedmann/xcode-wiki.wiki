@@ -113,6 +113,26 @@
   10. Navigate to Pods > OneSignalSDK > Framework > Select OneSignal.framework and press Open
 
 
+# Apply Pay
+
+- Use Xcode to enable the Apple Pay capability and create a merchant identifier.
+- In Certificates, Identifiers & Profiles, select Identifiers from the sidebar.
+  Under Identifiers, select Merchant IDs using the filter in the top-right.
+  Select your merchant identifier.
+  Under Apple Pay Payment Processing Certificate, click Create Certificate.
+- Keychain Access
+  Ensure you are in the "Certificates" section and you select "Apple Worldwide Developer Relations Certification Authority" before requesting a certificate.
+  Keychain Access > Certificate Assistant > Request a Certificate from a Certificate Authority.
+  In the Certificate Assistant dialog, enter an email address in the User Email Address field.
+  In the Common Name field, enter a name for the key (for example, Gita Kumar Dev Key).
+  Leave the CA Email Address field empty.
+  Select let me specify key pair information.
+  Select EEC + Key Size 256.
+  Save to disk.
+- Click Choose File.
+- Download Certificate.
+- Import to KeyChain.
+
 
 # Certificate Generation
 
