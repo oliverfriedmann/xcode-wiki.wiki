@@ -171,3 +171,11 @@
 
 - AppStore Connect, My Apps, XXX, Testflight, Provide Export Compliance, ..., 
 
+# Apple Pay
+- Import Merchant ID Certificate to KeyChain
+- Export from KeyChain to .p12 file (if not possible, you might be missing the private key or your not selecting the correct category in KeyChain)
+- Run:
+```
+openssl pkcs12 -in ApplePayMerchantIdentity_and_privatekey.p12 -out ApplePay.key.pem -nocerts -nodes
+openssl pkcs12 -in ApplePayMerchantIdentity_and_privatekey.p12 -out ApplePay.crt.pem -clcerts -nokeys
+```
