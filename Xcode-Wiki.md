@@ -1,5 +1,7 @@
 # Compile Errors
 
+* `xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance`: `sudo xcode-select -s /Applications/Xcode.app/Contents/Developer`
+
 
 * `XXX has conflicting provisioning settings. XXX is automatically signed for development, but a conflicting code signing identity iPhone Distribution has been manually specified. Set the code signing identity value to "iPhone Developer" in the build settings editor, or switch to manual signing in the project editor.`
 
